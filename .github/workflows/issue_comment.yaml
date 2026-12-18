@@ -5,7 +5,7 @@ on:
     types: opened
 
 jobs:
-  comment-with-acction:
+  comment-with-action:
     runs-on: ubuntu-latest
     steps:
       - name: "dump github context"
